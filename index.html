@@ -1,0 +1,18 @@
+curl --request POST \
+  --url https://api.crun.ai/api/v1/client/job/CreateTask \
+  --header 'Content-Type: application/json' \
+  --header 'x-api-key: <ak_F706JoTg6Mxg8cky42cdXxJTh0MLf3cN>' \
+  --data '
+{
+  "model": "grok-imagine/i2v",
+  "input": {
+    "img_urls": [
+      "https://example.com/reference.png"
+    ],
+    "duration": 12,
+    "resolution": "720p",
+    "prompt": "Animate the scene with gentle camera motion and soft lighting.",
+    "mode": "normal"
+  }
+}
+'
